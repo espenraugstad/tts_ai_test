@@ -1,0 +1,47 @@
+main {
+    width: 70%;
+    max-width: 100ch;
+    margin: 0 auto;
+}
+
+h3 {
+    margin-top: 1rem;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 1rem 0;
+}
+
+textarea {
+    width: 80ch;
+    height: 200px;
+}
+
+button {
+    width: fit-content;
+    padding: 0.5rem;
+    margin-top: 1rem;
+}
+
+.unclickable {
+    pointer-events: none;
+    /* Disables all pointer events */
+    cursor: not-allowed;
+    /* Changes the cursor to indicate it's not clickable */
+    opacity: 0.6;
+    /* Optional: Visually indicate the disabled state */
+}
+
+
+audio {
+    width: 200px;
+    margin-top: 1rem;
+    background-color: grey;
+}
+
+.hidden {
+    visibility: hidden;
+}
